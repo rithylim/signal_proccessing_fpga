@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=fir_filter",
+      "-c",
+      "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls_src\\src\\fir_filter.cpp"
+    ],
+    "file": "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls_src\\src\\fir_filter.cpp"
+  },
+  {
+    "directory": "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls_src\\src\\filter_tb.cpp"
+    ],
+    "file": "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls_src\\src\\filter_tb.cpp"
+  }
+]

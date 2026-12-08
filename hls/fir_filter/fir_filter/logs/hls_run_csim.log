@@ -1,0 +1,568 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls/fir_filter/fir_filter 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls/fir_filter/fir_filter/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls/fir_filter/fir_filter'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../../hls_src/src/filters.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls_src/src/filters.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../../hls_src/src/fir_filter.cpp' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls_src/src/fir_filter.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../../hls_src/src/filter_tb.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls_src/src/filter_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=fir_filter' from hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7a100tcsg324-1' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7a100t-csg324-1'
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/rithy/Desktop/N7-ESECA/SignalProcessing/pre_lab/hls/fir_filter/fir_filter/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [HLS 200-2191] C-Simulation will use clang-16 as the compiler
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../../../hls_src/src/filter_tb.cpp in debug mode
+   Compiling ../../../../../../hls_src/src/fir_filter.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../../../hls_src/src/filter_tb.cpp:2:
+In file included from ../../../../../../hls_src/src/filters.h:6:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\ap_fixed.h:9:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\etc/ap_common.h:668:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\etc/ap_private.h:68:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\hls_half.h:26:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\hls_fpo.h:140:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/AMDDesignTools/2025.2/Vitis/include\gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/AMDDesignTools/2025.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../../../hls_src/src/fir_filter.cpp:1:
+In file included from ../../../../../../hls_src/src/filters.h:6:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\ap_fixed.h:9:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\etc/ap_common.h:668:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\etc/ap_private.h:68:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\hls_half.h:26:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include\hls_fpo.h:140:
+In file included from C:/AMDDesignTools/2025.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/AMDDesignTools/2025.2/Vitis/include\gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/AMDDesignTools/2025.2/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Output data written to C:\Users\rithy\Desktop\N7-ESECA\SignalProcessing\pre_lab\hls_src\python\hls_output.txt
+Mismatch at sample 0: Output = -0.0385742, Golden = 0
+Mismatch at sample 1: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 2: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 3: Output = -0.0219727, Golden = 0
+Mismatch at sample 4: Output = -0.0219727, Golden = 0
+Mismatch at sample 5: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 6: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 7: Output = -0.0219727, Golden = 0
+Mismatch at sample 8: Output = -0.0219727, Golden = 0
+Mismatch at sample 9: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 10: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 11: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 12: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 13: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 14: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 15: Output = -0.0219727, Golden = -0.000183105
+Mismatch at sample 16: Output = -0.0219727, Golden = -0.000183105
+Mismatch at sample 17: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 18: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 19: Output = -0.0219727, Golden = -0.000305176
+Mismatch at sample 20: Output = -0.0219727, Golden = -0.000305176
+Mismatch at sample 21: Output = -0.0219727, Golden = 0.000305176
+Mismatch at sample 22: Output = -0.0219727, Golden = 0.000305176
+Mismatch at sample 23: Output = -0.0219727, Golden = -0.000366211
+Mismatch at sample 24: Output = -0.0219727, Golden = -0.000366211
+Mismatch at sample 25: Output = -0.0219727, Golden = 0.000488281
+Mismatch at sample 26: Output = -0.0219727, Golden = 0.000488281
+Mismatch at sample 27: Output = -0.0219727, Golden = -0.000488281
+Mismatch at sample 28: Output = -0.0219727, Golden = -0.000488281
+Mismatch at sample 29: Output = -0.0219727, Golden = 0.000671387
+Mismatch at sample 30: Output = -0.0219727, Golden = 0.000671387
+Mismatch at sample 31: Output = -0.0219727, Golden = -0.000732422
+Mismatch at sample 32: Output = -0.0219727, Golden = -0.000732422
+Mismatch at sample 33: Output = -0.0219727, Golden = 0.000793457
+Mismatch at sample 34: Output = -0.0219727, Golden = 0.000793457
+Mismatch at sample 35: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 36: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 37: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 38: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 39: Output = -0.0219727, Golden = -0.00115967
+Mismatch at sample 40: Output = -0.0219727, Golden = -0.00115967
+Mismatch at sample 41: Output = -0.0219727, Golden = 0.0012207
+Mismatch at sample 42: Output = -0.0219727, Golden = 0.00128174
+Mismatch at sample 43: Output = -0.0219727, Golden = -0.00128174
+Mismatch at sample 44: Output = -0.0219727, Golden = -0.00128174
+Mismatch at sample 45: Output = -0.0219727, Golden = 0.00146484
+Mismatch at sample 46: Output = -0.0219727, Golden = 0.00146484
+Mismatch at sample 47: Output = -0.0219727, Golden = -0.00152588
+Mismatch at sample 48: Output = -0.0219727, Golden = -0.00152588
+Mismatch at sample 49: Output = -0.0219727, Golden = 0.00164795
+Mismatch at sample 50: Output = -0.0219727, Golden = 0.00164795
+Mismatch at sample 51: Output = -0.0219727, Golden = -0.00170898
+Mismatch at sample 52: Output = -0.0219727, Golden = -0.00170898
+Mismatch at sample 53: Output = -0.0219727, Golden = 0.00177002
+Mismatch at sample 54: Output = -0.0219727, Golden = 0.00177002
+Mismatch at sample 55: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 56: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 57: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 58: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 59: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 60: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 61: Output = -0.0219727, Golden = 0.0020752
+Mismatch at sample 62: Output = -0.0219727, Golden = 0.0020752
+Mismatch at sample 63: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 64: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 65: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 66: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 67: Output = -0.0219727, Golden = -0.00213623
+Mismatch at sample 68: Output = -0.0219727, Golden = -0.00213623
+Mismatch at sample 69: Output = -0.0219727, Golden = 0.00219727
+Mismatch at sample 70: Output = -0.0219727, Golden = 0.00219727
+Mismatch at sample 71: Output = -0.0219727, Golden = -0.00219727
+Mismatch at sample 72: Output = -0.0219727, Golden = -0.00219727
+Mismatch at sample 73: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 74: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 75: Output = -0.0219727, Golden = -0.00219727
+Mismatch at sample 76: Output = -0.0219727, Golden = -0.00219727
+Mismatch at sample 77: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 78: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 79: Output = -0.0219727, Golden = -0.00219727
+Mismatch at sample 80: Output = -0.0219727, Golden = -0.00219727
+Mismatch at sample 81: Output = -0.0219727, Golden = 0.00219727
+Mismatch at sample 82: Output = -0.0219727, Golden = 0.00219727
+Mismatch at sample 83: Output = -0.0219727, Golden = -0.00213623
+Mismatch at sample 84: Output = -0.0219727, Golden = -0.00213623
+Mismatch at sample 85: Output = -0.0219727, Golden = 0.00219727
+Mismatch at sample 86: Output = -0.0219727, Golden = 0.00219727
+Mismatch at sample 87: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 88: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 89: Output = -0.0219727, Golden = 0.00213623
+Mismatch at sample 90: Output = -0.0219727, Golden = 0.0020752
+Mismatch at sample 91: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 92: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 93: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 94: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 95: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 96: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 97: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 98: Output = -0.0219727, Golden = 0.00177002
+Mismatch at sample 99: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 100: Output = -0.0219727, Golden = -0.00177002
+Mismatch at sample 101: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 102: Output = -0.0219727, Golden = 0.00170898
+Mismatch at sample 103: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 104: Output = -0.0219727, Golden = -0.00158691
+Mismatch at sample 105: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 106: Output = -0.0219727, Golden = 0.00152588
+Mismatch at sample 107: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 108: Output = -0.0219727, Golden = -0.00140381
+Mismatch at sample 109: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 110: Output = -0.0219727, Golden = 0.00128174
+Mismatch at sample 111: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 112: Output = -0.0219727, Golden = -0.0012207
+Mismatch at sample 113: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 114: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 115: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 116: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 117: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 118: Output = -0.0219727, Golden = 0.000793457
+Mismatch at sample 119: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 120: Output = -0.0219727, Golden = -0.000732422
+Mismatch at sample 121: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 122: Output = -0.0219727, Golden = 0.000610352
+Mismatch at sample 123: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 124: Output = -0.0219727, Golden = -0.000427246
+Mismatch at sample 125: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 126: Output = -0.0219727, Golden = 0.000427246
+Mismatch at sample 127: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 128: Output = -0.0219727, Golden = -0.000305176
+Mismatch at sample 129: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 130: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 131: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 132: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 133: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 134: Output = -0.0219727, Golden = 0
+Mismatch at sample 135: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 136: Output = -0.0219727, Golden = 0
+Mismatch at sample 137: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 138: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 139: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 140: Output = -0.0219727, Golden = 0.00012207
+Mismatch at sample 141: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 142: Output = -0.0219727, Golden = -0.000183105
+Mismatch at sample 143: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 144: Output = -0.0219727, Golden = 0.000244141
+Mismatch at sample 145: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 146: Output = -0.0219727, Golden = -0.000183105
+Mismatch at sample 147: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 148: Output = -0.0219727, Golden = 0.000244141
+Mismatch at sample 149: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 150: Output = -0.0219727, Golden = -0.000244141
+Mismatch at sample 151: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 152: Output = -0.0219727, Golden = 0.000244141
+Mismatch at sample 153: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 154: Output = -0.0219727, Golden = -0.000305176
+Mismatch at sample 155: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 156: Output = -0.0219727, Golden = 0.000244141
+Mismatch at sample 157: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 158: Output = -0.0219727, Golden = -0.000244141
+Mismatch at sample 159: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 160: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 161: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 162: Output = -0.0219727, Golden = -0.000183105
+Mismatch at sample 163: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 164: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 165: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 166: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 167: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 168: Output = -0.0219727, Golden = 0.00012207
+Mismatch at sample 169: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 170: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 171: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 172: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 173: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 174: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 175: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 176: Output = -0.0219727, Golden = 0
+Mismatch at sample 177: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 178: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 179: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 180: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 181: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 182: Output = -0.0219727, Golden = 0
+Mismatch at sample 183: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 184: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 185: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 186: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 187: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 188: Output = -0.0219727, Golden = 0.00012207
+Mismatch at sample 189: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 190: Output = -0.0219727, Golden = -0.000183105
+Mismatch at sample 191: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 192: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 193: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 194: Output = -0.0219727, Golden = -0.000305176
+Mismatch at sample 195: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 196: Output = -0.0219727, Golden = 0.000366211
+Mismatch at sample 197: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 198: Output = -0.0219727, Golden = -0.000488281
+Mismatch at sample 199: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 200: Output = -0.0219727, Golden = 0.000488281
+Mismatch at sample 201: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 202: Output = -0.0219727, Golden = -0.000610352
+Mismatch at sample 203: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 204: Output = -0.0219727, Golden = 0.000732422
+Mismatch at sample 205: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 206: Output = -0.0219727, Golden = -0.000732422
+Mismatch at sample 207: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 208: Output = -0.0219727, Golden = 0.000854492
+Mismatch at sample 209: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 210: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 211: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 212: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 213: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 214: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 215: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 216: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 217: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 218: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 219: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 220: Output = -0.0219727, Golden = 0.00109863
+Mismatch at sample 221: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 222: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 223: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 224: Output = -0.0219727, Golden = 0.00115967
+Mismatch at sample 225: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 226: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 227: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 228: Output = -0.0219727, Golden = 0.00115967
+Mismatch at sample 229: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 230: Output = -0.0219727, Golden = -0.00115967
+Mismatch at sample 231: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 232: Output = -0.0219727, Golden = 0.00109863
+Mismatch at sample 233: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 234: Output = -0.0219727, Golden = -0.00115967
+Mismatch at sample 235: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 236: Output = -0.0219727, Golden = 0.00109863
+Mismatch at sample 237: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 238: Output = -0.0219727, Golden = -0.00115967
+Mismatch at sample 239: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 240: Output = -0.0219727, Golden = 0.00109863
+Mismatch at sample 241: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 242: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 243: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 244: Output = -0.0219727, Golden = 0.00115967
+Mismatch at sample 245: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 246: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 247: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 248: Output = -0.0219727, Golden = 0.00109863
+Mismatch at sample 249: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 250: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 251: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 252: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 253: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 254: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 255: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 256: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 257: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 258: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 259: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 260: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 261: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 262: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 263: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 264: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 265: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 266: Output = -0.0219727, Golden = -0.000854492
+Mismatch at sample 267: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 268: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 269: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 270: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 271: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 272: Output = -0.0219727, Golden = 0.000854492
+Mismatch at sample 273: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 274: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 275: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 276: Output = -0.0219727, Golden = 0.000854492
+Mismatch at sample 277: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 278: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 279: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 280: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 281: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 282: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 283: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 284: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 285: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 286: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 287: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 288: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 289: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 290: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 291: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 292: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 293: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 294: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 295: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 296: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 297: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 298: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 299: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 300: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 301: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 302: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 303: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 304: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 305: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 306: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 307: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 308: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 309: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 310: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 311: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 312: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 313: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 314: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 315: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 316: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 317: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 318: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 319: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 320: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 321: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 322: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 323: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 324: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 325: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 326: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 327: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 328: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 329: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 330: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 331: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 332: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 333: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 334: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 335: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 336: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 337: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 338: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 339: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 340: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 341: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 342: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 343: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 344: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 345: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 346: Output = -0.0219727, Golden = -0.000915527
+Mismatch at sample 347: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 348: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 349: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 350: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 351: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 352: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 353: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 354: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 355: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 356: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 357: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 358: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 359: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 360: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 361: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 362: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 363: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 364: Output = -0.0219727, Golden = 0.00109863
+Mismatch at sample 365: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 366: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 367: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 368: Output = -0.0219727, Golden = 0.0012207
+Mismatch at sample 369: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 370: Output = -0.0219727, Golden = -0.00128174
+Mismatch at sample 371: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 372: Output = -0.0219727, Golden = 0.00128174
+Mismatch at sample 373: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 374: Output = -0.0219727, Golden = -0.00140381
+Mismatch at sample 375: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 376: Output = -0.0219727, Golden = 0.00140381
+Mismatch at sample 377: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 378: Output = -0.0219727, Golden = -0.00152588
+Mismatch at sample 379: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 380: Output = -0.0219727, Golden = 0.00158691
+Mismatch at sample 381: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 382: Output = -0.0219727, Golden = -0.00164795
+Mismatch at sample 383: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 384: Output = -0.0219727, Golden = 0.00177002
+Mismatch at sample 385: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 386: Output = -0.0219727, Golden = -0.00177002
+Mismatch at sample 387: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 388: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 389: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 390: Output = -0.0219727, Golden = -0.00189209
+Mismatch at sample 391: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 392: Output = -0.0219727, Golden = 0.00189209
+Mismatch at sample 393: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 394: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 395: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 396: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 397: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 398: Output = -0.0219727, Golden = -0.0020752
+Mismatch at sample 399: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 400: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 401: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 402: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 403: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 404: Output = -0.0219727, Golden = 0.0020752
+Mismatch at sample 405: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 406: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 407: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 408: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 409: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 410: Output = -0.0219727, Golden = -0.00183105
+Mismatch at sample 411: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 412: Output = -0.0219727, Golden = 0.00177002
+Mismatch at sample 413: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 414: Output = -0.0219727, Golden = -0.00170898
+Mismatch at sample 415: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 416: Output = -0.0219727, Golden = 0.00152588
+Mismatch at sample 417: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 418: Output = -0.0219727, Golden = -0.00146484
+Mismatch at sample 419: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 420: Output = -0.0219727, Golden = 0.00128174
+Mismatch at sample 421: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 422: Output = -0.0219727, Golden = -0.00109863
+Mismatch at sample 423: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 424: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 425: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 426: Output = -0.0219727, Golden = -0.000732422
+Mismatch at sample 427: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 428: Output = -0.0219727, Golden = 0.000610352
+Mismatch at sample 429: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 430: Output = -0.0219727, Golden = -0.000488281
+Mismatch at sample 431: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 432: Output = -0.0219727, Golden = 0.000305176
+Mismatch at sample 433: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 434: Output = -0.0219727, Golden = -0.000244141
+Mismatch at sample 435: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 436: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 437: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 438: Output = -0.0219727, Golden = 0
+Mismatch at sample 439: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 440: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 441: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 442: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 443: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 444: Output = -0.0219727, Golden = -0.00012207
+Mismatch at sample 445: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 446: Output = -0.0219727, Golden = 0.000183105
+Mismatch at sample 447: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 448: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 449: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 450: Output = -0.0219727, Golden = 0.00012207
+Mismatch at sample 451: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 452: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 453: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 454: Output = -0.0219727, Golden = -6.10352e-05
+Mismatch at sample 455: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 456: Output = -0.0219727, Golden = 6.10352e-05
+Mismatch at sample 457: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 458: Output = -0.0219727, Golden = -0.000244141
+Mismatch at sample 459: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 460: Output = -0.0219727, Golden = 0.000305176
+Mismatch at sample 461: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 462: Output = -0.0219727, Golden = -0.000366211
+Mismatch at sample 463: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 464: Output = -0.0219727, Golden = 0.000488281
+Mismatch at sample 465: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 466: Output = -0.0219727, Golden = -0.000549316
+Mismatch at sample 467: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 468: Output = -0.0219727, Golden = 0.000671387
+Mismatch at sample 469: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 470: Output = -0.0219727, Golden = -0.000732422
+Mismatch at sample 471: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 472: Output = -0.0219727, Golden = 0.000732422
+Mismatch at sample 473: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 474: Output = -0.0219727, Golden = -0.000854492
+Mismatch at sample 475: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 476: Output = -0.0219727, Golden = 0.000854492
+Mismatch at sample 477: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 478: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 479: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 480: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 481: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 482: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 483: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 484: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 485: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 486: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 487: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 488: Output = -0.0219727, Golden = 0.0010376
+Mismatch at sample 489: Output = -0.0219727, Golden = 0.00201416
+Mismatch at sample 490: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 491: Output = -0.0219727, Golden = -0.00195313
+Mismatch at sample 492: Output = -0.0219727, Golden = 0.000976563
+Mismatch at sample 493: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 494: Output = -0.0219727, Golden = -0.0010376
+Mismatch at sample 495: Output = -0.0219727, Golden = -0.00201416
+Mismatch at sample 496: Output = -0.0219727, Golden = 0.000915527
+Mismatch at sample 497: Output = -0.0219727, Golden = 0.00195313
+Mismatch at sample 498: Output = -0.0219727, Golden = -0.000976563
+Mismatch at sample 499: Output = -0.0219727, Golden = -0.00201416
+Total mismatches: 500 out of 500 samples.
+Test FAILED!
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1
+@E Simulation failed: Function 'main' returns nonzero value '1'.
+ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: CSIM Failed
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 15.965 seconds; peak allocated memory: 407.418 MB.

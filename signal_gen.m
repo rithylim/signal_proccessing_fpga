@@ -1,4 +1,4 @@
-clear; clc; close all;
+clc; close all;
 
 Fs    = 100e6;
 N     = 512;

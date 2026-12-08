@@ -1,0 +1,157 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter\\fir_filter\\fir_filter.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "12/08/26 10:19:17",
+ "timestampMillis": "1796721557545",
+ "buildStep": {
+  "cmdId": "63b253b8-087e-4cad-872d-4a526fd48e41",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter\\fir_filter\\logs\\fir_filter.steps.log",
+  "commandLine": "C:/AMDDesignTools/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter\\hls_config.cfg --work_dir fir_filter ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter\\hls_config.cfg",
+   "--work_dir",
+   "fir_filter"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/08/26 10:19:17",
+ "timestampMillis": "1796721557546",
+ "status": {
+  "cmdId": "63b253b8-087e-4cad-872d-4a526fd48e41",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "12/08/26 10:19:26",
+ "timestampMillis": "1796721566040",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "fir_filter",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls_src\\src\\filters.h",
+     "C:/Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls_src\\src\\fir_filter.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "12/08/26 10:19:26",
+ "timestampMillis": "1796721566041",
+ "buildStep": {
+  "cmdId": "1f9cc473-0392-45b9-b693-6eafef528161",
+  "name": "",
+  "logFile": "C:/Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter\\fir_filter\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\rithy\\Desktop\\N7-ESECA\\SignalProcessing\\pre_lab\\hls\\fir_filter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/08/26 10:19:26",
+ "timestampMillis": "1796721566042",
+ "status": {
+  "cmdId": "1f9cc473-0392-45b9-b693-6eafef528161",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/08/26 10:19:36",
+ "timestampMillis": "1796721576792",
+ "status": {
+  "cmdId": "1f9cc473-0392-45b9-b693-6eafef528161",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/08/26 10:19:36",
+ "timestampMillis": "1796721576918",
+ "status": {
+  "cmdId": "63b253b8-087e-4cad-872d-4a526fd48e41",
+  "state": "CS_FAILED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/08/26 10:19:36",
+ "timestampMillis": "1796721576920",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/08/26 10:19:36",
+ "timestampMillis": "1796721576921",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
